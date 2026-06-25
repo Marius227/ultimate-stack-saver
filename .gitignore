@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.local
+.dev.vars
+*.local
+.wrangler/
+.DS_Store
+.idea/
+*.iml
+out/

@@ -1,0 +1,5 @@
+MARIUS_PASSWORD=dein-passwort
+NELE_PASSWORD=ihr-passwort
+JWT_SECRET=mindestens-32-zeichen-langer-zufallsstring
+SUPABASE_URL=https://xxxxxxxxxxxx.supabase.co
+SUPABASE_SERVICE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
